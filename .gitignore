@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+backend/data/*
+!backend/data/.gitkeep
+!backend/data/DATASET.md
+backend/models/*
+!backend/models/.gitkeep
+!backend/models/url_classifier.joblib
+!backend/models/metrics.json
+frontend/node_modules/
+frontend/dist/
